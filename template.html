@@ -799,6 +799,52 @@ html.dark .ld-st{background:rgba(255,255,255,.04);border-color:var(--line);borde
 .lp-2c{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .lp-inv .ld-sem{grid-template-columns:repeat(6,minmax(0,1fr))!important}
 .rep .lp-inv .card{padding:14px 16px!important;margin:0 0 12px!important}
+/* ===== Temas de color ===== */
+html[data-th=zafiro]{--ld:#2f5bea;--ldd:#1a2f8f;--ld2:#7d9bff;--tt:#e2e8ff;--tt2:#c3d0ff;--tm:#4b5a8a;--b0:#eef1fb;--b1:#c9d6ff;--b2:#e0e6ff;--b3:#d7d0ff;--dk1:#18245e}
+html[data-th=rubelita]{--ld:#d6246e;--ldd:#8e1048;--ld2:#f47aab;--tt:#fde3ee;--tt2:#f9c4da;--tm:#8a4a64;--b0:#fbf0f4;--b1:#f8c9dc;--b2:#fde3ee;--b3:#f3d6ff;--dk1:#5a1030}
+html[data-th=topacio]{--ld:#e8730c;--ldd:#a44a05;--ld2:#f6ad5c;--tt:#fdebd8;--tt2:#f9d3ab;--tm:#8a6142;--b0:#fbf4ec;--b1:#fbd7b0;--b2:#fde9d6;--b3:#f6e2b8;--dk1:#5a2d08}
+html[data-th=amatista]{--ld:#7c4ddf;--ldd:#4a2596;--ld2:#b39af2;--tt:#ece5fc;--tt2:#d7c9f8;--tm:#66578a;--b0:#f3f0fb;--b1:#d9ccff;--b2:#ece5fc;--b3:#f2d2f0;--dk1:#2e1a63}
+html[data-th=aguamarina]{--ld:#1597c9;--ldd:#0b6087;--ld2:#6cc9ea;--tt:#dff3fb;--tt2:#bfe6f5;--tm:#4a6f80;--b0:#eef7fb;--b1:#bfe8f7;--b2:#dff3fb;--b3:#cfeff0;--dk1:#0b3a52}
+html[data-th=peridoto]{--ld:#7aa81a;--ldd:#4b6a08;--ld2:#b6d95a;--tt:#eef6d9;--tt2:#dcedb3;--tm:#5f6e42;--b0:#f5f8ec;--b1:#e0f0b8;--b2:#eef6d9;--b3:#f4efc4;--dk1:#2f420a}
+html[data-th=turmalina]{--ld:#13998a;--ldd:#0a5f56;--ld2:#5fcfc2;--tt:#ddf3f0;--tt2:#bce8e2;--tm:#4a6e69;--b0:#eff7f5;--b1:#bfe9e3;--b2:#ddf3f0;--b3:#f0dcc8;--dk1:#0a3d38}
+html[data-th=onix]{--ld:#1c1c1e;--ldd:#000000;--ld2:#8e8e93;--tt:#ecebe6;--tt2:#d6d4cc;--tm:#5c5a54;--b0:#f4f2ec;--b1:#e6e2d6;--b2:#f1eee6;--b3:#dcd8cc;--dk1:#2a2a2a}
+html[data-th=diamante]{--ld:#3a3f4a;--ldd:#15171c;--ld2:#a9b0bd;--tt:#eef0f4;--tt2:#dde1e8;--tm:#5f6672;--b0:#f7f8fa;--b1:#e8ecf3;--b2:#ffffff;--b3:#eef0f6;--dk1:#2a2f3a}
+html[data-th]:not(.dark) body{background:var(--b0)!important}
+html[data-th] .ld-bg{background:radial-gradient(60% 55% at 0% 0%,var(--b1) 0%,transparent 70%),radial-gradient(55% 50% at 100% 0%,var(--b2) 0%,transparent 70%),radial-gradient(60% 60% at 100% 100%,var(--b3) 0%,transparent 70%),radial-gradient(50% 50% at 15% 100%,var(--b2) 0%,transparent 70%),var(--b0)}
+html.dark[data-th] .ld-bg{background:radial-gradient(60% 55% at 0% 0%,var(--dk1) 0%,transparent 70%),radial-gradient(60% 60% at 100% 100%,var(--dk1) 0%,transparent 75%),#0d0f13}
+html[data-th]:not(.dark) .ld-side{background:linear-gradient(180deg,var(--b1),var(--b2))}
+html[data-th] .ld-nav h6,html[data-th] .ld-eye,html[data-th] .ld-sub,html[data-th] .ldk small,html[data-th] .ld-ask{color:var(--tm)}
+html[data-th] .ld-wk-v em,html[data-th] .ldk-h em,html[data-th] .ldpie-s div,html[data-th]:not(.dark) .hk-chip.hkd{background:var(--tt)!important;color:var(--ld)!important}
+html[data-th] .ldk-i,html[data-th]:not(.dark) .hk-i{background:var(--tt)!important;color:var(--ld)!important}
+html[data-th] .ld-dots i{background:var(--tt2)}html[data-th] .ld-dots i.f{background:var(--ld2)}html[data-th] .ld-dots span.on i.f{background:var(--ldd)}
+html[data-th] .ldk-mb i{background:var(--tt2)}html[data-th] .ldk-mb i.on{background:var(--ld)}
+html[data-th] .ld-nav a em{color:var(--ldd)}html[data-th] .ld-n{background:var(--ld)}
+html[data-th]:not(.dark) .gb{background:linear-gradient(180deg,var(--tt2),var(--ld2))!important}
+html[data-th]:not(.dark) .gb.on,html[data-th]:not(.dark) .gb.pt.on{background:linear-gradient(180deg,var(--ld),var(--ldd))!important;box-shadow:0 8px 18px rgba(0,0,0,.18)!important}
+html[data-th]:not(.dark) .ich-k div.hl,html[data-th]:not(.dark) .insk div.hl,html[data-th]:not(.dark) .ires-k div.hl{background:var(--tt)!important;border-color:var(--tt2)!important}
+html[data-th] .ld-av,html[data-th] .ld-logo{background:linear-gradient(135deg,var(--ld),var(--ldd))}
+html[data-th] .ldx-c.on{background:var(--tt);border-color:var(--tt2)}html[data-th] .ldx-tabs button.on{color:var(--ld)}
+html[data-th] .ld-wk-v em.d,html[data-th] .ldk-h em.d{background:#fde4df!important;color:#c2410c!important}
+html[data-th] .rep{background:var(--b0)!important}html[data-th] .rep .rep-h{background:linear-gradient(115deg,#fff 45%,var(--tt))!important}
+html[data-th] .lp-t i{background:var(--ld2)}html[data-th] .lp-col.on .lp-t i{background:var(--ldd)}html[data-th] .lp-col.on .lp-t b,html[data-th] .lp-col.on>span{color:var(--ldd)}html[data-th] .lp-t u.lpav{border-top-color:var(--ldd)}
+html[data-th] .ldc-t{background:linear-gradient(135deg,var(--ld),var(--ldd))}html[data-th] .ldc-s b{background:var(--ld)}html[data-th] .lp-st div{background:var(--tt)}html[data-th] .lp-tb tr.ap td{background:var(--tt)}
+html.dark .gb{background:var(--ld2)!important;opacity:.55;box-shadow:none!important}html.dark .gb.on,html.dark .gb.pt.on{background:var(--ld)!important;opacity:1}
+html.dark .chip.on,html.dark .btn.pri,html.dark .btn.dark{background:var(--ld)!important;border-color:var(--ld)!important;color:#fff!important}html.dark .ld-nav a.on{background:var(--ld)}html.dark .hk-i,html.dark .ldk-i{color:var(--ld2)!important}
+/* selector de tema */
+.ld-thb{display:inline-flex;align-items:center;gap:5px;border:0;background:transparent;padding:0;font-size:11px;color:var(--mut);cursor:pointer}.ld-thb i{width:8px;height:8px;border-radius:50%;background:var(--ld)}
+.thp{position:fixed;inset:0;z-index:125;background:rgba(10,20,16,.18)}
+.thp-box{position:absolute;right:24px;top:70px;width:min(420px,calc(100% - 32px));background:rgba(250,251,250,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid #fff;border-radius:22px;padding:16px;box-shadow:0 30px 70px rgba(0,0,0,.22);color:#151a18}
+.thp-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.thp-h b{font-size:15px}.thp-x{width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.06);display:grid;place-items:center}
+.thp-g{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.thp-c{display:flex;gap:9px;align-items:center;border:1px solid #e6e8e7;background:#fff;border-radius:14px;padding:8px 10px;text-align:left;color:#151a18}
+.thp-c i{width:22px;height:22px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.thp-c b{display:block;font-size:13px}.thp-c small{display:block;font-size:11px;color:#6b726f}
+.thp-c.on{border-color:var(--ld);box-shadow:0 0 0 2px var(--ld)}
+.thp-l{font-size:12px;color:#6b726f;margin:14px 0 6px}
+.thp-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:rgba(0,0,0,.05);border-radius:99px;padding:4px}
+.thp-seg button{display:flex;gap:6px;align-items:center;justify-content:center;border:0;background:transparent;border-radius:99px;padding:8px;font-size:13px;color:#151a18}.thp-seg button.on{background:#fff;font-weight:600;color:var(--ld);box-shadow:0 2px 6px rgba(0,0,0,.08)}
+@media (max-width:640px){.thp-box{right:16px;left:16px;top:auto;bottom:16px;width:auto}}
+
 </style>
 </head><body><div id="root"></div>
 <script id="state" type="application/json">__STATE__</script>
@@ -1316,6 +1362,16 @@ const ldCap=s=>s.charAt(0)+s.slice(1).toLowerCase();
 function ldFilter(q){q=(q||'').toLowerCase().trim();document.querySelectorAll('.ld-nav a').forEach(a=>{a.style.display=!q||a.dataset.n.includes(q)?'':'none'})}
 function ldWeekCard(){const vals=[...Array(13)].map((_,i)=>wTotal(UI.fy,UI.q,i+1,'units'));const sw=UI.w||lastW();const c=vals[sw-1],p=sw>1?vals[sw-2]:null;const mx=Math.max(1,...vals.map(v=>v||0));
  return `<div class="ld-wk"><div class="ld-wk-h"><small>Ventas de la semana</small><span data-act="go" data-v="metas">${ic('open',13)}</span></div><div class="ld-wk-v"><b>${c!=null?nf(c):'—'} un.</b>${c!=null&&p?`<em class="${c>=p?'u':'d'}">${c>=p?'+':''}${Math.round((c/p-1)*100)}%</em>`:''}</div><div class="ld-dots">${vals.map((v,i)=>{const n=v==null?0:Math.max(1,Math.round(v/mx*5));return `<span class="${i+1===sw?'on':''}">${[...Array(5)].map((_,k)=>`<i class="${5-k<=n?'f':''}"></i>`).join('')}</span>`}).join('')}</div><small class="ld-wk-f">W01–W13 · Q${UI.q} FY${UI.fy}</small></div>`}
+/* ===== Temas de color (estilo gema) ===== */
+IC.ldpal='<circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3"/><circle cx="12" cy="7.5" r="1.3"/><circle cx="15.5" cy="10" r="1.3"/><path d="M12 21a2.5 2.5 0 0 1 0-5h1.5a2.5 2.5 0 0 0 2.5-2.5"/>';
+const LDTH={"zafiro": {"n": "Zafiro", "d": "azul profundo", "c": "#2f5bea", "p": ["#2f5bea", "#7d9bff", "#f0a83a", "#c9b8f0", "#38b2e8", "#a3adc6"], "dd": "#1a2f8f"}, "esmeralda": {"n": "Esmeralda", "d": "verde vivo", "c": "#1e8c64", "p": ["#1e8c64", "#5fcf9f", "#e9a93a", "#c9b48f", "#2fb5a0", "#9fb3a9"], "dd": "#0f5e43"}, "rubelita": {"n": "Rubelita", "d": "rosa intenso", "c": "#d6246e", "p": ["#d6246e", "#f47aab", "#f0a83a", "#c9a0d8", "#ff8a7a", "#b9a2ad"], "dd": "#8e1048"}, "topacio": {"n": "Topacio", "d": "naranja imperial", "c": "#e8730c", "p": ["#e8730c", "#f6ad5c", "#7a9e3a", "#d8c19e", "#e0b23a", "#b8a796"], "dd": "#a44a05"}, "amatista": {"n": "Amatista", "d": "violeta", "c": "#7c4ddf", "p": ["#7c4ddf", "#b39af2", "#f0a83a", "#e3b4e6", "#5aa7e8", "#ada5c2"], "dd": "#4a2596"}, "aguamarina": {"n": "Aguamarina", "d": "azul claro", "c": "#1597c9", "p": ["#1597c9", "#6cc9ea", "#f0a83a", "#a9d6c8", "#2bb3a0", "#9fb4bd"], "dd": "#0b6087"}, "peridoto": {"n": "Peridoto", "d": "verde lima", "c": "#7aa81a", "p": ["#7aa81a", "#b6d95a", "#e8a33a", "#d6cf9e", "#3fae7a", "#a8b096"], "dd": "#4b6a08"}, "turmalina": {"n": "Turmalina", "d": "verde azulado", "c": "#13998a", "p": ["#13998a", "#5fcfc2", "#e9a93a", "#d8c7a6", "#3f8fd6", "#9fb3af"], "dd": "#0a5f56"}, "onix": {"n": "Ónix", "d": "negro y marfil", "c": "#1c1c1e", "p": ["#1c1c1e", "#8e8e93", "#c8a96a", "#d6d4cc", "#5c5a54", "#b5b2a8"], "dd": "#000000"}, "diamante": {"n": "Diamante", "d": "blanco y brillo", "c": "#3a3f4a", "p": ["#3a3f4a", "#a9b0bd", "#c9a24a", "#dfe3ea", "#6f8db5", "#c4c9d2"], "dd": "#15171c"}};const LDTH_ORD=["zafiro", "esmeralda", "rubelita", "topacio", "amatista", "aguamarina", "peridoto", "turmalina", "onix", "diamante"];const LDLINES=['iPhone','Mac','iPad','Watch','AirPods','Accesorios'];
+function ldThKey(){let k='esmeralda';try{k=localStorage.getItem('asc3-th')||'esmeralda'}catch(e){}return LDTH[k]?k:'esmeralda'}
+const ldThName=()=>LDTH[ldThKey()].n;
+function ldThApply(k){if(!LDTH[k])k='esmeralda';try{localStorage.setItem('asc3-th',k)}catch(e){}const el=document.documentElement;if(k==='esmeralda')delete el.dataset.th;else el.dataset.th=k;const t=LDTH[k];LDLINES.forEach((l,i)=>LCOL[l]=t.p[i]);t.p.forEach((c,i)=>LDC[i]=c);LDC[6]=t.dd}
+function ldThHTML(){const k=ldThKey();return `<div class="thp-box"><div class="thp-h"><b>Tema del dashboard</b><button type="button" class="thp-x" data-act="thClose">${ic('x',14)}</button></div><div class="thp-g">${LDTH_ORD.map(x=>`<button type="button" class="thp-c ${x===k?'on':''}" data-act="thSet" data-v="${x}"><i style="background:linear-gradient(135deg,${LDTH[x].c},${LDTH[x].dd})"></i><span><b>${LDTH[x].n}</b><small>${LDTH[x].d}</small></span></button>`).join('')}</div><div class="thp-l">Apariencia</div><div class="thp-seg"><button type="button" class="${UI.dark?'':'on'}" data-act="thApp" data-v="light">${ic('sun',14)}Claro</button><button type="button" class="${UI.dark?'on':''}" data-act="thApp" data-v="dark">${ic('moon',14)}Oscuro</button></div></div>`}
+function ldThOpen(){let d=document.getElementById('thp');if(!d){d=document.createElement('div');d.id='thp';d.className='thp';d.addEventListener('mousedown',e=>{if(e.target===d)d.remove()});document.body.appendChild(d)}d.innerHTML=ldThHTML()}
+const ldThRefresh=()=>{const d=document.getElementById('thp');if(d)d.innerHTML=ldThHTML()};
+ldThApply(ldThKey());
 const LDMET_DEF={resumen:'d',metas:'d'};
 function ldMetAll(){if(!UI.metricBy){let s={};try{s=JSON.parse(localStorage.getItem('asc3-metric')||'{}')}catch(e){}UI.metricBy=Object.assign({},LDMET_DEF,s)}return UI.metricBy}
 function ldMetOf(v){const m=ldMetAll()[v];return m||'u'}
@@ -1325,7 +1381,7 @@ function layout(){
  const title=v==='resumen'?'Resumen':(SHORT[v]==='Inventario'?'Inventario':t);
  return `<div class="ld-bg"></div><div class="ld ${UI.side?'open':''}">
  <aside class="ld-side">
-  <div class="ld-brand"><span class="ld-logo">${ic('phone',18)}</span><div><b>Apple Shop Core</b><small>Falabella Costanera</small></div><select class="ld-fy" data-chg="fy" title="Año fiscal">${S.fyList.map(f=>`<option value="${f}" ${f===UI.fy?'selected':''}>FY${f}</option>`).join('')}</select></div>
+  <div class="ld-brand"><span class="ld-logo">${ic('phone',18)}</span><div><b>Apple Shop Core</b><button type="button" class="ld-thb" data-act="thMenu" title="Cambiar tema de color"><i></i>${ldThName()} ▾</button></div><select class="ld-fy" data-chg="fy" title="Año fiscal">${S.fyList.map(f=>`<option value="${f}" ${f===UI.fy?'selected':''}>FY${f}</option>`).join('')}</select></div>
   <label class="ld-search">${ic('search',15)}<input type="search" placeholder="Buscar" oninput="ldFilter(this.value)"><kbd>⌘K</kbd></label>
   <nav class="ld-nav">${VIEWS.map(g=>`<h6>${ldCap(g[0])}</h6>`+g[1].map(x=>`<a class="${x[0]===v?'on':''}" data-act="go" data-v="${x[0]}" data-n="${SHORT[x[0]].toLowerCase()}">${ic(x[2],17)}<span>${SHORT[x[0]]}</span>${bd[x[0]]?`<em>${bd[x[0]]}</em>`:''}</a>`).join('')).join('')}</nav>
   ${ldWeekCard()}
@@ -1336,6 +1392,7 @@ function layout(){
  <main class="ld-main" id="printArea">
   <header class="ld-top"><button class="ld-ib ld-burger" data-act="side">${ic('menu',18)}</button><div class="ld-tt"><div class="ld-eye">${UI.w?'W'+p2(UI.w)+' · ':''}Q${UI.q} FY${UI.fy} · ${longDate()}</div><h1>${title}</h1></div>
    <div class="ld-tr"><button class="ld-ask" data-act="quick">${ic('ask',15)}<span>Registra una observación, acción o promoción…</span><b>Registrar</b></button>
+   <button class="ld-ib" data-act="thMenu" title="Tema de color">${ic('ldpal',17)}</button>
    <button class="ld-ib" data-act="bell" title="Avisos">${ic('bell',17)}${ac?`<span class="ld-n">${ac}</span>`:''}</button>
    <button class="ld-ib ${UI.dirty?'dirty':''}" data-act="save" title="Guardar" ${UI.dirty?'':'disabled'}>${ic('save',16)}</button>
    <button class="ld-exp" data-act="ldExport">${ic('dl',15)}<span>Exportar informe</span></button></div></header>
@@ -1800,7 +1857,7 @@ const A={
  quick:()=>modal('Registrar',`<p class="muted" style="margin:0">¿Qué quieres registrar? Se refleja en el Resumen y en su sección.</p>${[['addObs','Observación de competencia','pie','Share de tienda'],['addPA','Acción Apple','tag','Promociones y cuotas Apple'],['addPromo','Promoción o cuotas','tag','Promociones y cuotas Apple'],['addEv','Evento comercial','cal','Seasonality']].map(([a,l,i,s])=>`<button type="button" class="qk" data-act="qk" data-v="${a}"><span class="fi" style="background:var(--soft)">${ic(i,16)}</span><span><b>${l}</b><small>${s}</small></span></button>`).join('')}`,null),
  qk:v=>{closeModal();A[v]()},
  save:()=>save(),
- ldExport:()=>ldxOpen(),ldxMet:v=>{const[k,m]=v.split('|');ldSetMet(k,m);ldxRefresh();rerender()},ldxTab:v=>{ldxState().tab=v;ldxRefresh()},ldxSec:v=>{const X=ldxState();const i=X.secs.indexOf(v);if(i>=0)X.secs.splice(i,1);else X.secs.push(v);ldxRefresh()},ldxCover:()=>{const X=ldxState();X.cover=!X.cover;ldxRefresh()},ldxClose:()=>ldxClose(),ldxGo:()=>ldxRun(),ldxXls:()=>{ldxClose();exportXlsx()},ldxBk:()=>{ldxClose();backup()},
+ ldExport:()=>ldxOpen(),thMenu:()=>ldThOpen(),thClose:()=>{const d=document.getElementById('thp');if(d)d.remove()},thSet:v=>{ldThApply(v);rerender();ldThRefresh()},thApp:v=>{if((v==='dark')!==!!UI.dark)A.theme();ldThRefresh()},ldxMet:v=>{const[k,m]=v.split('|');ldSetMet(k,m);ldxRefresh();rerender()},ldxTab:v=>{ldxState().tab=v;ldxRefresh()},ldxSec:v=>{const X=ldxState();const i=X.secs.indexOf(v);if(i>=0)X.secs.splice(i,1);else X.secs.push(v);ldxRefresh()},ldxCover:()=>{const X=ldxState();X.cover=!X.cover;ldxRefresh()},ldxClose:()=>ldxClose(),ldxGo:()=>ldxRun(),ldxXls:()=>{ldxClose();exportXlsx()},ldxBk:()=>{ldxClose();backup()},
  resTog:v=>{resHid(v);UI.resHide[v]=!UI.resHide[v];try{localStorage.setItem('asc3-reshide',JSON.stringify(UI.resHide))}catch(e){}rerender()},
  resAll:v=>{resHid('x');Object.keys(RSEC).forEach(k=>UI.resHide[k]=v!=='1');try{localStorage.setItem('asc3-reshide',JSON.stringify(UI.resHide))}catch(e){}rerender()},
  discard:()=>{if(!confirm('¿Descartar los cambios que no has guardado?'))return;try{S=JSON.parse(SAVED)}catch(e){}UI.dirty=false;UI.draft=null;try{localStorage.removeItem('asc3-draft')}catch(e){}toast('Cambios descartados');rerender()},pdf:()=>pdf(),reports:()=>{UI.side=false;rerender();reportsModal()},repOne:v=>makePdf([v]),repAll:()=>makePdf(REPORT_ORDER),excel:()=>excelModal(),tpl:()=>template(),backup:()=>backup()
